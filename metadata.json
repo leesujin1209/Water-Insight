@@ -1,0 +1,6 @@
+{
+  "name": "AI 기반 농업용수 수질 관리 및 오염 예측 서비스",
+  "description": "농민을 위한 AI 수질 안심 서비스 - 간편한 신호등 수질 지도, 오염 예측, 그리고 AI 비서 상담",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
